@@ -1,0 +1,17 @@
+SUPPLY CHAIN OPTIMIZATION – BUSINESS RECOMMENDATIONS
+============================================================
+
+1. INVENTORY RISK: 5.2% of inventory records fall below the reorder point. Immediate replenishment action is recommended for 0 high-risk SKUs.
+
+2. WAREHOUSE OPERATIONS: WH_4 has the fewest stockout events and should serve as a benchmark. WH_5 requires operational review to reduce stockout frequency.
+
+3. SUPPLIER STRATEGY: Lead time variance across suppliers is 1.7 days. Prioritise orders through SUP_5 (fastest, 7.0 days) and negotiate improvement with SUP_4 (8.6 days).
+
+4. PROMOTIONS: Promotional periods drive 27.7% higher average daily sales (avg 24.9 vs 19.5 without promotion). Scale inventory pre-promotion to prevent stockouts.
+
+5. AI DEMAND FORECASTING: The Gradient Boosting model achieves R²=0.6888 and RMSE=5.11 units on unseen test data. Integrate this model into procurement planning for more accurate ordering.
+
+6. ORDER QUANTITY OPTIMIZATION: The calculated average EOQ across SKUs is 554 units. Compare against actual order quantities and adjust procurement plans to minimise holding and ordering costs.
+
+7. SAFETY STOCK: Average recommended safety stock is 119 units per SKU at a 95% service level. SKUs with safety stock below current inventory gaps should be replenished immediately.
+
