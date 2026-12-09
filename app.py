@@ -512,7 +512,7 @@ elif page == "💡 Recommendations":
 
     rec_file = RES_DIR / "recommendations.txt"
     if rec_file.exists():
-        with open(rec_file, "r") as f:
+        with open(rec_file, "r", encoding="cp1252", errors="replace") as f:
             recs_raw = f.read()
         lines = [l.strip() for l in recs_raw.split("\n") if l.strip() and not l.startswith("=") and "RECOMMENDATIONS" not in l]
         icons = ["🔴","🏭","🚚","🎯","🤖","📦","🛡️"]
