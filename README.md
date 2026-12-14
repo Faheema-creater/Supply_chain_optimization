@@ -1,4 +1,5 @@
 # Supply Chain Optimization Using Data Analytics and AI
+🔗 **Live dashboard:** https://faheema-supply-chain.streamlit.app
 
 **Author:** Faheema MZ  
 **Title:** BCA – Data Analytics with Artificial Intelligence  
@@ -7,7 +8,7 @@
 
 ## Project Description
 
-This project applies end-to-end data analytics and machine learning to a real-world supply chain dataset covering **50 SKUs**, **5 warehouses**, **10 suppliers**, and **4 regions** across the full calendar year 2024 (91,250 records).
+This project applies end-to-end data analytics and machine learning to a a synthetic supply chain dataset (generated for academic use) covering **50 SKUs**, **5 warehouses**, **10 suppliers**, and **4 regions** across the full calendar year 2024 (91,250 records).
 
 Key objectives:
 - Analyse demand patterns, inventory levels, and stockout events
@@ -63,6 +64,14 @@ Key objectives:
 ## Project Structure
 
 ```
+## Screenshots
+
+![Overview](screenshots/overview.png)
+![Demand Analysis](screenshots/demand.png)
+![Inventory and Stockout](screenshots/inventory.png)
+![AI Forecasting](screenshots/forecasting.png)
+
+---
 FaheemaMZ_supply_chain_optimization/
 ├── data/
 │   └── supply_chain_dataset1.csv          # Raw dataset
@@ -78,6 +87,7 @@ FaheemaMZ_supply_chain_optimization/
 ├── requirements.txt                       # Python dependencies
 ├── README.md                              # This file
 └── FaheemaMZ_ProjectReport.docx           # Full project report
+
 ```
 
 ---
