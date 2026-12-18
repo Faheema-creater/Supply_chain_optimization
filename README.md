@@ -1,4 +1,5 @@
 # Supply Chain Optimization Using Data Analytics and AI
+
 🔗 **Live dashboard:** https://faheema-supply-chain.streamlit.app
 
 **Author:** Faheema MZ  
@@ -8,7 +9,7 @@
 
 ## Project Description
 
-This project applies end-to-end data analytics and machine learning to a a synthetic supply chain dataset (generated for academic use) covering **50 SKUs**, **5 warehouses**, **10 suppliers**, and **4 regions** across the full calendar year 2024 (91,250 records).
+This project applies end-to-end data analytics and machine learning to a synthetic supply chain dataset (generated for academic use) covering **50 SKUs**, **5 warehouses**, **10 suppliers**, and **4 regions** across the full calendar year 2024 (91,250 records).
 
 Key objectives:
 - Analyse demand patterns, inventory levels, and stockout events
@@ -17,6 +18,15 @@ Key objectives:
 - Train and compare three ML models (Linear Regression, Random Forest, Gradient Boosting) for demand forecasting
 - Deliver business recommendations to reduce stockouts and optimise procurement
 - Present all findings through an interactive Streamlit dashboard
+
+---
+
+## Screenshots
+
+![Overview](screenshots/overview.png)
+![Demand Analysis](screenshots/demand.png)
+![Inventory and Stockout](screenshots/inventory.png)
+![AI Forecasting](screenshots/forecasting.png)
 
 ---
 
@@ -63,6 +73,7 @@ Key objectives:
 
 ## Project Structure
 
+```
 FaheemaMZ_supply_chain_optimization/
 ├── data/
 │   └── supply_chain_dataset1.csv          # Raw dataset
@@ -80,6 +91,8 @@ FaheemaMZ_supply_chain_optimization/
 ├── README.md                              # This file
 └── FaheemaMZ_ProjectReport.docx           # Full project report
 ```
+
+---
 
 ## Setup & Run Instructions
 
@@ -150,12 +163,17 @@ All pages include **sidebar filters** by Region, Warehouse, SKU, and Date Range.
 7. **Safety Stock** – Maintain avg 119 units/SKU at 95% service level
 
 ---
-##Notes
-The dataset is synthetic, so the figures show the analysis method and not real business performance.
-The saved model was trained with scikit-learn 1.9.1, which is pinned in requirements.txt so the model loads correctly.
-Contact
 
-##Faheema MZ
-LinkedIn: https://www.linkedin.com/in/mzfaheema
-GitHub: https://github.com/Faheema-creater
+## Notes
+
+- The dataset is synthetic, so the figures show the analysis method and not real business performance.
+- The saved model was trained with scikit-learn 1.9.1, which is pinned in `requirements.txt` so the model loads correctly.
+
+---
+
+## Contact
+
+**Faheema MZ**  
+LinkedIn: https://www.linkedin.com/in/mzfaheema  
+GitHub: https://github.com/Faheema-creater  
 Email: mzfaheema@gmail.com
