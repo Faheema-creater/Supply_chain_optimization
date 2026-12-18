@@ -63,15 +63,6 @@ Key objectives:
 
 ## Project Structure
 
-```
-## Screenshots
-
-![Overview](screenshots/overview.png)
-![Demand Analysis](screenshots/demand.png)
-![Inventory and Stockout](screenshots/inventory.png)
-![AI Forecasting](screenshots/forecasting.png)
-
----
 FaheemaMZ_supply_chain_optimization/
 ├── data/
 │   └── supply_chain_dataset1.csv          # Raw dataset
@@ -81,16 +72,14 @@ FaheemaMZ_supply_chain_optimization/
 ├── models/
 │   └── trained_models/
 │       └── best_demand_model.pkl          # Saved Gradient Boosting model
+├── screenshots/                           # Dashboard screenshots used in this README
 ├── FaheemaMZ_SupplyChainOptimization.py   # Main analysis script
 ├── FaheemaMZ_SupplyChainOptimization.ipynb # Jupyter Notebook version
 ├── app.py                                 # Streamlit interactive dashboard
 ├── requirements.txt                       # Python dependencies
 ├── README.md                              # This file
 └── FaheemaMZ_ProjectReport.docx           # Full project report
-
 ```
-
----
 
 ## Setup & Run Instructions
 
@@ -161,9 +150,12 @@ All pages include **sidebar filters** by Region, Warehouse, SKU, and Date Range.
 7. **Safety Stock** – Maintain avg 119 units/SKU at 95% service level
 
 ---
+##Notes
+The dataset is synthetic, so the figures show the analysis method and not real business performance.
+The saved model was trained with scikit-learn 1.9.1, which is pinned in requirements.txt so the model loads correctly.
+Contact
 
-## Contact
-
-**Faheema MZ**  
-www.linkedin.com/in/mzfaheema 
-mzfaheema@gmail.com
+##Faheema MZ
+LinkedIn: https://www.linkedin.com/in/mzfaheema
+GitHub: https://github.com/Faheema-creater
+Email: mzfaheema@gmail.com
